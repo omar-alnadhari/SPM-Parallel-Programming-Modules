@@ -1,0 +1,18 @@
+# Automatically detect text files
+* text=auto
+
+# Source code and build files use Linux line endings
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.h text eol=lf
+Makefile text eol=lf
+*.mk text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+.gitignore text eol=lf
+
+# Binary files
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
